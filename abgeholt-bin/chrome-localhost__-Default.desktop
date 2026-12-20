@@ -1,0 +1,10 @@
+# Abgeholt's window is a Chromium --app window. On Wayland Chromium ignores
+# --class and reports the app ID chrome-localhost__-Default, so taskbars only
+# find Abgeholt's icon through a desktop file with that name.
+[Desktop Entry]
+Type=Application
+Name=Abgeholt
+Exec=abgeholt open
+Icon=abgeholt
+NoDisplay=true
+StartupWMClass=chrome-localhost__-Default

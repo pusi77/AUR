@@ -21,7 +21,8 @@ source=("${pkgname%-bin}-${pkgver}-LICENSE::${_raw}/LICENSE"
         "${pkgname%-bin}-${pkgver}.appdata.xml::${_raw}/packaging/appimage/org.speicherstadt.abgeholt.appdata.xml"
         "${pkgname%-bin}-${pkgver}.svg::${_raw}/public/icon.svg"
         "${pkgname%-bin}-${pkgver}.png::${_raw}/public/icon-512.png"
-        "abgeholt.service")
+        "abgeholt.service"
+        "chrome-localhost__-Default.desktop")
 source_x86_64=("${pkgname%-bin}-${pkgver}-x86_64::${url}/releases/download/v${pkgver}/abgeholt-linux-x64")
 source_aarch64=("${pkgname%-bin}-${pkgver}-aarch64::${url}/releases/download/v${pkgver}/abgeholt-linux-arm64")
 sha256sums=('d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee'
@@ -29,7 +30,8 @@ sha256sums=('d8a6cc31abc16b6748c7a21f21611f5a1ec33f67d22ca23d7da1c19b95496bee'
             '9e407c218ad278727df9f40ff938b35b8686822cfd192b6c201bb8cf2ba6997f'
             'e1ac9f06177b6d9136fd6b3053201e5dd7b7efb43d180316017950a67dcd20b9'
             'cb94795a16f220174f872f393755e166cb09bd213274893431a3748d2dfc5bdb'
-            'a5bcdda84bbd02d299c9384eb326aaeadc537b955bddc914dd636045c55dec73')
+            'a5bcdda84bbd02d299c9384eb326aaeadc537b955bddc914dd636045c55dec73'
+            '11c453225b1d3ac65646d85ac68e30196fbcba2faca7a2bb007654f5cb8a3162')
 sha256sums_x86_64=('8c69d18500dd8a71b90dbd6d2597419083dbbf40207b68badc8dd48dab79ddaa')
 sha256sums_aarch64=('d21503fb8a6e214c44c788c82014075a76656c690aeda5c7ac76de87aeaa9c24')
 
@@ -40,6 +42,7 @@ package() {
   install -Dm644 "$_n-$pkgver.appdata.xml" "$pkgdir/usr/share/metainfo/org.speicherstadt.abgeholt.appdata.xml"
   install -Dm644 "$_n-$pkgver.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/$_n.svg"
   install -Dm644 "$_n-$pkgver.png" "$pkgdir/usr/share/icons/hicolor/512x512/apps/$_n.png"
+  install -Dm644 chrome-localhost__-Default.desktop -t "$pkgdir/usr/share/applications"
   install -Dm644 abgeholt.service -t "$pkgdir/usr/lib/systemd/user"
   install -Dm644 "$_n-$pkgver-LICENSE" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
 }
