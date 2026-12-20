@@ -3,6 +3,12 @@
 oldver = "old.json"
 newver = "new.json"
 
+[abgeholt-bin]
+source = "github"
+github = "Speicherstadt/abgeholt"
+use_latest_release = true
+prefix = "v"
+
 [awsm-bin]
 source = "github"
 github = "AleG03/awsm"

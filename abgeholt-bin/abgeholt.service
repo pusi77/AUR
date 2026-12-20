@@ -1,0 +1,12 @@
+# Same unit `abgeholt install` writes, pointing at the packaged binary.
+# Enable with: systemctl --user enable --now abgeholt
+[Unit]
+Description=Abgeholt: fetch invoices from online portals
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/abgeholt --background
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

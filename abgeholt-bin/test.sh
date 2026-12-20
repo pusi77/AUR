@@ -1,0 +1,1 @@
+[ "$(abgeholt --version)" = "$pkgver" ]

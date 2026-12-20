@@ -6,6 +6,7 @@ is written only by CI, as `pusi77-robot`.
 
 | Package | Update source |
 |---|---|
+| abgeholt-bin | GitHub releases |
 | awsm-bin | GitHub releases |
 | ciphey | GitHub releases |
 | ciphey-bin | GitHub releases |
