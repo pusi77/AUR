@@ -1,0 +1,6 @@
+post_install() {
+  echo '==> Start Abgeholt at login (UI at http://localhost:4317):'
+  echo '      systemctl --user enable --now abgeholt'
+  echo '==> Do not run "abgeholt install": it copies the binary to ~/.local/bin,'
+  echo '    which pacman will not update.'
+}
