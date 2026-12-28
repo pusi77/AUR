@@ -2,7 +2,7 @@
 # Contributor: pusi77-robot <pusineriandrea+gmail+com>
 
 pkgname=ciphey
-pkgver=0.12.1
+pkgver=0.16.0
 pkgrel=1
 epoch=1
 pkgdesc="Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes"
@@ -12,7 +12,7 @@ license=('MIT')
 depends=('glibc' 'libgcc' 'oniguruma' 'openssl' 'sqlite')
 makedepends=('cargo')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-b2sums=('7c1e2a25d430abc13dcc7ce10be3978e27816d791caa241ed5f7e3ab9092ddd54f2cef42ef6835390b1dc4494b638a07e25db906143dace88e5f78c8529b48d2')
+b2sums=('430eb89489e855f0bdf566d9b2199d11774c56dc82642a756571a587049b0edaa6fced06880a857b817f7759fd2676028d58678e65142fa6d70862c73b8b238c')
 
 prepare() {
     cd "Ciphey-$pkgver"
